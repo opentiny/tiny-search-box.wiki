@@ -1,5 +1,7 @@
 修改 packages/search-box/psckage.json 中的版本号
 
+> 发正式包之前务必先发 alpha 版本先验证清楚
+
 ## 自动发包（推荐）
 
 打一个 tag(比如 `v0.1.1`) 之后，会自动发包。
