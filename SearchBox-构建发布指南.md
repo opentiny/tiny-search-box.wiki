@@ -4,6 +4,12 @@
 
 打一个 tag(比如 v0.1.1) 之后，会自动发包。
 
+```bash
+git tag -a v0.1.1 -m "release v0.1.1"
+
+git push origin v0.1.1
+```
+
 ## 手动发包
 
 也可以执行以下命令手动发包。
