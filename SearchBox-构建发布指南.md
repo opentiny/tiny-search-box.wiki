@@ -1,4 +1,4 @@
-修改 packages/search-box/psckage.json 中的版本号
+修改 packages/search-box/package.json 中的版本号
 
 > 发正式包之前务必先发 alpha 版本先验证清楚
 
